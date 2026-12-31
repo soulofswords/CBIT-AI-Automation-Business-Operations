@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+hotel_bot.log
+
+bot_state.json
+*.log
+__pycache__/
+key.txt
+logs/
